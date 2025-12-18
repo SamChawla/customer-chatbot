@@ -1,0 +1,7 @@
+{
+  "title": "Customer Support Chatbot",
+  "sdk": "docker",
+  "sdk_version": "latest",
+  "app_file": "app.py"
+}
+
